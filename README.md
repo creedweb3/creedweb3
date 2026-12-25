@@ -1,7 +1,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"><img src="assets/light/header.svg" width="100%" alt="Creed. Web developer. Linux tinkerer. Building for the web, fixing what Linux is missing."></picture>
 
 <p>
-<a href="https://discord.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-discord.svg"><img src="assets/light/l-discord.svg" height="46" alt="Discord: web3.creed"></picture></a><a href="https://anime4nerd.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-site.svg"><img src="assets/light/l-site.svg" height="46" alt="Website: anime4nerd.pages.dev"></picture></a><a href="https://www.linkedin.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-linkedin.svg"><img src="assets/light/l-linkedin.svg" height="46" alt="LinkedIn: sudo rebuild"></picture></a>
+<a href="https://discord.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-discord.svg"><img src="assets/light/l-discord.svg" height="46" alt="Discord: web3.creed"></picture></a><a href="https://anime4nerd.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-site.svg"><img src="assets/light/l-site.svg" height="46" alt="Website: anime4nerd"></picture></a><a href="https://www.linkedin.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-linkedin.svg"><img src="assets/light/l-linkedin.svg" height="46" alt="LinkedIn: sudo rebuild"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/work.svg"><img src="assets/light/work.svg" width="100%" alt="Selected work"></picture>
@@ -14,6 +14,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img src="assets/light/activity.svg" width="100%" alt="Activity, last 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg"><img src="assets/light/snake.svg" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg"><img src="assets/light/activity-stats.svg" width="100%" alt="756 contributions in the last 12 months, best streak 13 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg"><img src="assets/light/activity-stats.svg" width="100%" alt="757 contributions in the last 12 months, best streak 13 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img src="assets/light/footer.svg" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

@@ -31,7 +31,7 @@ PROJECTS = [  # repo, title, description
 STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language")]
 LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
-    ("l-site", "Website", "anime4nerd.pages.dev", "https://anime4nerd.pages.dev"),
+    ("l-site", "Website", "anime4nerd", "https://anime4nerd.pages.dev"),
     ("l-linkedin", "LinkedIn", "sudo rebuild", "https://www.linkedin.com/"),
 ]
 

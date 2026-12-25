@@ -194,5 +194,24 @@ def main():
     print(f"built: {d['total']} contributions, streak {d['cur']}/{d['best']}, langs {[(n, round(p, 1)) for n, p in d['langs']]}")
 
 
+def fit_snake():
+    """Re-frame Platane/snk's output so its grid lines up with the page's 48px margins (run after the snake step)."""
+    import re
+    for mode in THEMES:
+        p = os.path.join(HERE, "assets", mode, "snake.svg")
+        if not os.path.exists(p):
+            continue
+        svg_ = open(p).read()
+        m = re.search(r'viewBox="(-?[\d.]+) (-?[\d.]+) ([\d.]+) ([\d.]+)" width="[\d.]+" height="[\d.]+"', svg_)
+        if not m or m.group(1) != "-16":
+            continue  # already fitted, or an unknown layout
+        y, w, h = float(m.group(2)), float(m.group(3)), float(m.group(4))
+        grid = w - 36  # snk cells run from x=2 to x=w-34
+        k = grid / 804
+        vw = W * k
+        svg_ = svg_.replace(m.group(0), f'viewBox="{2 - 48 * k:.1f} {y:g} {vw:.1f} {h:g}" width="{W}" height="{h * W / vw:.0f}"', 1)
+        open(p, "w").write(svg_)
+
+
 if __name__ == "__main__":
-    main()
+    fit_snake() if "--fit-snake" in sys.argv else main()

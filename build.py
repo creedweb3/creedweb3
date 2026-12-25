@@ -28,7 +28,7 @@ STACK = ["React", "Node.js", "Express", "MongoDB", "TypeScript"]
 LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
     ("l-site", "Website", "anime4nerd", f"https://github.com/{USER}/anime4nerd"),
-    ("l-linkedin", "LinkedIn", "soon", "https://www.linkedin.com/"),
+    ("l-linkedin", "LinkedIn", "Under reconstruction", "https://www.linkedin.com/"),
 ]
 
 # Transparent backgrounds, so each version sits on GitHub's own page colour
@@ -99,7 +99,7 @@ def header(t):
 
 def link(t, label, value, first):
     x = 48 if first else 0  # the first link lines up with the page margin
-    return svg(x + 150, 46, T(x, 14, label.upper(), 10, t["mu"], 600, ls=1.5) + T(x, 37, value, 16, t["k"], 700))
+    return svg(x + max(150, len(value) * 10 + 30), 46, T(x, 14, label.upper(), 10, t["mu"], 600, ls=1.5) + T(x, 37, value, 16, t["k"], 700))
 
 
 def section(t, label):

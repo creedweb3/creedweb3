@@ -29,6 +29,7 @@ jobs:
           outputs: |
             assets/light/snake.svg?color_snake=#e4002b&color_dots=#f0f0f0,#ffc9d1,#ff8095,#f0294a,#a8001c&color_dot_border=#00000000
             assets/dark/snake.svg?color_snake=#ff3b4e&color_dots=#1c2027,#4a0f18,#8a1428,#d81f3f,#ff6b80&color_dot_border=#00000000
+      - run: python3 build.py --fit-snake
       - name: Commit if anything changed
         run: |
           git config user.name "github-actions[bot]"

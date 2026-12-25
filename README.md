@@ -14,6 +14,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img src="assets/light/activity.svg" width="100%" alt="Activity, last 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg"><img src="assets/light/snake.svg" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg"><img src="assets/light/activity-stats.svg" width="100%" alt="1,242 contributions in the last 12 months, best streak 13 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg"><img src="assets/light/activity-stats.svg" width="100%" alt="754 contributions in the last 12 months, best streak 13 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img src="assets/light/footer.svg" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

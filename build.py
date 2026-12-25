@@ -10,6 +10,10 @@ import os
 import urllib.request
 from xml.sax.saxutils import escape as esc
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from icons import ICONS  # noqa: E402
+
 USER = "creedweb3"
 HERE = os.path.dirname(os.path.abspath(__file__))
 W = 900
@@ -24,7 +28,7 @@ PROJECTS = [  # repo, title, description
     ("dotfiles", "dotfiles", "Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper."),
     ("openTHX", "openTHX", "Exact THX Spatial sound without Razer's own software stack."),
 ]
-STACK = ["React", "Node.js", "Express", "MongoDB", "TypeScript"]
+STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language")]
 LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
     ("l-site", "Website", "anime4nerd", f"https://github.com/{USER}/anime4nerd"),
@@ -113,8 +117,13 @@ def project(t, i, title, desc, stars):
 
 
 def stack(t):
-    out = [T(48 + i * 160, 32, s, 18, t["k"], 600) for i, s in enumerate(STACK)]
-    return svg(W, 52, "".join(out))
+    out = []
+    for i, (s, role) in enumerate(STACK):
+        x = 48 + i * 162
+        # 30px logo in the text colour, name beside it, role underneath
+        out += [f'<path transform="translate({x} 12) scale(1.25)" d="{ICONS[s]}" fill="{t["k"]}"/>',
+                T(x + 42, 30, s, 18, t["k"], 700), T(x + 42, 48, role.upper(), 9.5, t["mu"], 600, ls=1.5)]
+    return svg(W, 68, "".join(out))
 
 
 def activity(t, d):
@@ -180,7 +189,7 @@ def main():
 {work}
 
 {pic("stack-h", "Stack")}
-{pic("stack", "Stack: " + ", ".join(STACK))}
+{pic("stack", "Stack: " + ", ".join(n for n, _ in STACK))}
 
 {pic("activity", f"Activity: {d['total']:,} contributions in the last 12 months, best streak {d['best']} days")}
 

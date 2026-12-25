@@ -126,29 +126,21 @@ def stack(t):
     return svg(W, 68, "".join(out))
 
 
-def activity(t, d):
-    h = 270
+def activity_head(t, d):
     b = [f'<rect x="48" y="22" width="16" height="16" fill="{t["red"]}"/>', T(48, 76, "Activity.", 40, t["k"], 800, ls=-2),
          T(852, 44, "LAST 12 MONTHS", 11, t["red"], 700, "end", 2),
          T(852, 66, "  ·  ".join(f"{n} {p:.1f}" for n, p in d["langs"]), 12, t["mu"], 500, "end")]
-    weeks, x0, y0, w, gap = d["weeks"], 48, 92, 804, 3
-    step = (w + gap) / len(weeks)
-    cs = step - gap
-    for wi, wk in enumerate(weeks):
-        for dd in wk["contributionDays"]:
-            wd = (datetime.date.fromisoformat(dd["date"]).weekday() + 1) % 7
-            v = dd["contributionCount"]
-            lv = 0 if v == 0 else 1 if v < 4 else 2 if v < 10 else 3 if v < 25 else 4
-            b.append(f'<rect x="{x0 + wi*step:.2f}" y="{y0 + wd*step:.2f}" width="{cs:.2f}" height="{cs:.2f}" fill="{t["lv"][lv]}" '
-                     f'class="c" style="animation-delay:{wi*.012:.2f}s"/>')
-    hh = 7 * step - gap
-    b.append(f'<line x1="48" y1="{y0+hh+14:.1f}" x2="852" y2="{y0+hh+14:.1f}" stroke="{t["g"]}"/>')
+    return svg(W, 92, "".join(b))
+
+
+def activity_stats(t, d):
+    # The grid itself is the snake (assets/<mode>/snake.svg), drawn by Platane/snk in the daily Action
+    b = [f'<line x1="48" y1="8" x2="852" y2="8" stroke="{t["g"]}"/>']
     stats = [(f"{d['total']:,}", "Contributions"), (d["best"], "Best streak"), (d["cur"], "Streak now"), (d["active"], "Active days"), (d["maxd"], "Most in a day")]
     for i, (n, label) in enumerate(stats):
         x = 48 + i * 162
-        b += [T(x, round(y0 + hh + 44, 1), n, 24, t["k"], 800, ls=-1), T(x, round(y0 + hh + 60, 1), label, 11, t["mu"], 500)]
-    css = ".c{opacity:0;animation:c .35s ease forwards}@keyframes c{to{opacity:1}}@media (prefers-reduced-motion:reduce){.c{animation:none;opacity:1}}"
-    return svg(W, h, "".join(b), css)
+        b += [T(x, 40, n, 24, t["k"], 800, ls=-1), T(x, 56, label, 11, t["mu"], 500)]
+    return svg(W, 70, "".join(b))
 
 
 def footer(t):
@@ -168,7 +160,7 @@ def main():
         out = os.path.join(HERE, "assets", mode)
         os.makedirs(out, exist_ok=True)
         files = {"header": header(t), "work": section(t, "SELECTED WORK"), "stack-h": section(t, "STACK"), "stack": stack(t),
-                 "activity": activity(t, d), "footer": footer(t)}
+                 "activity": activity_head(t, d), "activity-stats": activity_stats(t, d), "footer": footer(t)}
         for i, (f, label, value, _) in enumerate(LINKS):
             files[f] = link(t, label, value, i == 0)
         for i, (repo, title, desc) in enumerate(PROJECTS, 1):
@@ -191,7 +183,9 @@ def main():
 {pic("stack-h", "Stack")}
 {pic("stack", "Stack: " + ", ".join(n for n, _ in STACK))}
 
-{pic("activity", f"Activity: {d['total']:,} contributions in the last 12 months, best streak {d['best']} days")}
+{pic("activity", "Activity, last 12 months")}
+{pic("snake", "A snake eating the contribution grid")}
+{pic("activity-stats", f"{d['total']:,} contributions in the last 12 months, best streak {d['best']} days")}
 
 {pic("footer", "Activity redrawn daily by a GitHub Action")}
 """

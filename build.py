@@ -149,9 +149,16 @@ def footer(t):
                + T(852, 32, f"{USER} · {year}", 11, t["mu"], a="end"))
 
 
+def ver(mode, f):
+    """?v=<content hash>: a changed image gets a new address, so GitHub and browsers never show a stale cached copy."""
+    import hashlib
+    p = os.path.join(HERE, "assets", mode, f"{f}.svg")
+    return "?v=" + hashlib.sha1(open(p, "rb").read()).hexdigest()[:8] if os.path.exists(p) else ""
+
+
 def pic(f, alt, extra='width="100%"'):
-    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/{f}.svg">'
-            f'<img src="assets/light/{f}.svg" {extra} alt="{esc(alt)}"></picture>')
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/{f}.svg{ver("dark", f)}">'
+            f'<img src="assets/light/{f}.svg{ver("light", f)}" {extra} alt="{esc(alt)}"></picture>')
 
 
 def main():

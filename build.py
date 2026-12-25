@@ -28,7 +28,7 @@ STACK = ["React", "Node.js", "Express", "MongoDB", "TypeScript"]
 LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
     ("l-site", "Website", "anime4nerd", f"https://github.com/{USER}/anime4nerd"),
-    ("l-linkedin", "LinkedIn", "Under reconstruction", "https://www.linkedin.com/"),
+    ("l-linkedin", "LinkedIn", "sudo rebuild", "https://www.linkedin.com/"),
 ]
 
 # Transparent backgrounds, so each version sits on GitHub's own page colour

@@ -1,7 +1,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"><img src="assets/light/header.svg" width="100%" alt="Creed. Web developer. Linux tinkerer. Building for the web, fixing what Linux is missing."></picture>
 
 <p>
-<a href="https://discord.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-discord.svg"><img src="assets/light/l-discord.svg" height="46" alt="Discord: web3.creed"></picture></a><a href="https://github.com/creedweb3/anime4nerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-site.svg"><img src="assets/light/l-site.svg" height="46" alt="Website: anime4nerd"></picture></a><a href="https://www.linkedin.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-linkedin.svg"><img src="assets/light/l-linkedin.svg" height="46" alt="LinkedIn: soon"></picture></a>
+<a href="https://discord.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-discord.svg"><img src="assets/light/l-discord.svg" height="46" alt="Discord: web3.creed"></picture></a><a href="https://github.com/creedweb3/anime4nerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-site.svg"><img src="assets/light/l-site.svg" height="46" alt="Website: anime4nerd"></picture></a><a href="https://www.linkedin.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-linkedin.svg"><img src="assets/light/l-linkedin.svg" height="46" alt="LinkedIn: Under reconstruction"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/work.svg"><img src="assets/light/work.svg" width="100%" alt="Selected work"></picture>
@@ -12,6 +12,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-h.svg"><img src="assets/light/stack-h.svg" width="100%" alt="Stack"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><img src="assets/light/stack.svg" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img src="assets/light/activity.svg" width="100%" alt="Activity: 749 contributions in the last 12 months, best streak 13 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img src="assets/light/activity.svg" width="100%" alt="Activity: 1,238 contributions in the last 12 months, best streak 13 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img src="assets/light/footer.svg" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

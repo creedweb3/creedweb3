@@ -5,9 +5,15 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# Free-tier guards: public repo + standard runner = no billed minutes.
+# One run a day, a hard 5-minute cap, never two at once.
+concurrency:
+  group: refresh
+  cancel-in-progress: true
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest   # standard free runner; never a larger (paid) runner
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

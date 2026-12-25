@@ -12,7 +12,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-h.svg?v=a8de8cbb"><img src="assets/light/stack-h.svg?v=6a27cc07" width="100%" alt="Stack"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=0e745090"><img src="assets/light/stack.svg?v=1c780cef" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=b14fa851"><img src="assets/light/activity.svg?v=716a5933" width="100%" alt="Activity, last 12 months"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=5e79eaaf"><img src="assets/light/activity.svg?v=85238850" width="100%" alt="Activity, last 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=b735d15e"><img src="assets/light/snake.svg?v=6871f2f1" width="100%" alt="A snake eating the contribution grid"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=e5aa620a"><img src="assets/light/activity-stats.svg?v=f120cd35" width="100%" alt="758 contributions in the last 12 months, best streak 13 days"></picture>
 

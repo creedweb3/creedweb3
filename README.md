@@ -5,15 +5,15 @@
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/work.svg?v=ef1141c0"><img src="assets/light/work.svg?v=a65370f6" width="100%" alt="Selected work"></picture>
-<a href="https://github.com/creedweb3/anime4nerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1.svg?v=59fa65e3"><img src="assets/light/p1.svg?v=8f14c603" width="100%" alt="anime4nerd: Real-time 2x Anime4K upscaling for any web video, in WebGL2."></picture></a>
+<a href="https://github.com/creedweb3/anime4nerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1.svg?v=8ac24f28"><img src="assets/light/p1.svg?v=cbb3e73c" width="100%" alt="anime4nerd: Real-time 2x Anime4K upscaling for any web video, in WebGL2."></picture></a>
 <a href="https://github.com/creedweb3/dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p2.svg?v=4a150c3a"><img src="assets/light/p2.svg?v=c1e6ab1e" width="100%" alt="dotfiles: Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper."></picture></a>
 <a href="https://github.com/creedweb3/openTHX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p3.svg?v=ac11c564"><img src="assets/light/p3.svg?v=bf94fc2b" width="100%" alt="openTHX: Exact THX Spatial sound without Razer's own software stack."></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-h.svg?v=a8de8cbb"><img src="assets/light/stack-h.svg?v=6a27cc07" width="100%" alt="Stack"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=0e745090"><img src="assets/light/stack.svg?v=1c780cef" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=5e79eaaf"><img src="assets/light/activity.svg?v=85238850" width="100%" alt="Activity, last 12 months"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=5cd27bac"><img src="assets/light/activity.svg?v=093dcc6f" width="100%" alt="Activity, last 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=b735d15e"><img src="assets/light/snake.svg?v=6871f2f1" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=e5aa620a"><img src="assets/light/activity-stats.svg?v=f120cd35" width="100%" alt="758 contributions in the last 12 months, best streak 13 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=9b8651eb"><img src="assets/light/activity-stats.svg?v=63f1f072" width="100%" alt="892 contributions in the last 12 months, best streak 13 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=9b02c524"><img src="assets/light/footer.svg?v=92de58bc" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

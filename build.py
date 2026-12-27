@@ -31,7 +31,7 @@ PROJECTS = [  # repo, title, description, live site ("" for none)
 STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language"),
          ("JavaScript", "Language"), ("HTML5", "Markup"), ("CSS3", "Styling"), ("Python", "Scripting"), ("Supabase", "Backend"),
          ("Java", "Language"), ("PostgreSQL", "Database"), ("GraphQL", "API"), ("Shopify", "E-commerce"), ("Cloudflare", "Hosting"),
-         ("Git", "Version control"), ("Playwright", "Testing"), ("WebGL", "Graphics")]
+         ("Git", "Version control"), ("Playwright", "Testing"), ("WebGL", "Graphics"), ("Claude Code", "AI"), ("Arch Linux", "OS")]
 LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
     ("l-site", "Website", "soon", ""),

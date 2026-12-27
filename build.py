@@ -21,17 +21,20 @@ SANS = "Inter,'Helvetica Neue',Helvetica,Arial,sans-serif"
 
 # Content that does not come from the API
 NAME = "Creed."
-ROLE = "Web developer. Linux tinkerer."
-LINE = "Building for the web, fixing what Linux is missing."
-PROJECTS = [  # repo, title, description
-    ("anime4nerd", "anime4nerd", "Real-time 2x Anime4K upscaling for any web video, in WebGL2."),
-    ("dotfiles", "dotfiles", "Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper."),
-    ("openTHX", "openTHX", "Exact THX Spatial sound without Razer's own software stack."),
+ROLE = "Web developer in London."
+LINE = "Computer Science graduate. Fast front-ends, GPU video and Shopify themes."
+PROJECTS = [  # repo, title, description, live site ("" for none)
+    ("anime4nerd", "anime4nerd", "Real-time GPU upscaling for any web video, in WebGL2. 1,000+ users, rated 4.9/5.", "anime4nerd.com"),
+    ("TheCartRoom", "The Cart Room", "Responsive Shopify theme. Live demo at thecartroom.com, tested at 7 screen sizes.", "thecartroom.com"),
+    ("dotfiles", "dotfiles", "Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper.", ""),
 ]
-STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language")]
+STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language"),
+         ("JavaScript", "Language"), ("HTML5", "Markup"), ("CSS3", "Styling"), ("Python", "Scripting"), ("Supabase", "Backend"),
+         ("Java", "Language"), ("PostgreSQL", "Database"), ("GraphQL", "API"), ("Shopify", "E-commerce"), ("Cloudflare", "Hosting"),
+         ("Git", "Version control"), ("Playwright", "Testing"), ("WebGL", "Graphics")]
 LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
-    ("l-site", "Website", "anime4nerd", "https://anime4nerd.pages.dev"),
+    ("l-site", "Website", "soon", ""),
     ("l-linkedin", "LinkedIn", "sudo rebuild", "https://www.linkedin.com/"),
 ]
 
@@ -116,14 +119,23 @@ def project(t, i, title, desc, stars):
                + T(84, 54, desc, 12.5, t["mu"]) + f'<line x1="48" y1="71" x2="852" y2="71" stroke="{t["g"]}"/>')
 
 
+def project_parts(t, i, title, desc, stars, site):
+    """The same card cut into three strips, so the address can link to the site and the rest to the repo."""
+    star = T(852, 32, f"★ {stars}", 13, t["red"], 700, "end") if stars else ""
+    top = svg(W, 40, T(48, 32, f"0{i}", 12, t["red"], 700) + T(84, 32, title, 22, t["k"], 700, ls=-.5) + star)
+    url = svg(W, 20, T(84, 12, f"{site} ↗", 12.5, t["red"], 600))
+    bot = svg(W, 32, T(84, 14, desc, 12.5, t["mu"]) + f'<line x1="48" y1="31" x2="852" y2="31" stroke="{t["g"]}"/>')
+    return top, url, bot
+
+
 def stack(t):
     out = []
     for i, (s, role) in enumerate(STACK):
-        x = 48 + i * 162
+        x, y = 48 + i % 5 * 162, i // 5 * 64  # five to a row
         # 30px logo in the text colour, name beside it, role underneath
-        out += [f'<path transform="translate({x} 12) scale(1.25)" d="{ICONS[s]}" fill="{t["k"]}"/>',
-                T(x + 42, 30, s, 18, t["k"], 700), T(x + 42, 48, role.upper(), 9.5, t["mu"], 600, ls=1.5)]
-    return svg(W, 68, "".join(out))
+        out += [f'<path transform="translate({x} {12 + y}) scale(1.25)" d="{ICONS[s]}" fill="{t["k"]}"/>',
+                T(x + 42, 30 + y, s, 18, t["k"], 700), T(x + 42, 48 + y, role.upper(), 9.5, t["mu"], 600, ls=1.5)]
+    return svg(W, 68 + (len(STACK) - 1) // 5 * 64, "".join(out))
 
 
 def activity_head(t, d):
@@ -170,14 +182,23 @@ def main():
                  "activity": activity_head(t, d), "activity-stats": activity_stats(t, d), "footer": footer(t)}
         for i, (f, label, value, _) in enumerate(LINKS):
             files[f] = link(t, label, value, i == 0)
-        for i, (repo, title, desc) in enumerate(PROJECTS, 1):
-            files[f"p{i}"] = project(t, i, title, desc, d["stars"].get(repo, 0))
+        for i, (repo, title, desc, site) in enumerate(PROJECTS, 1):
+            st = d["stars"].get(repo, 0)
+            if site:
+                files[f"p{i}"], files[f"p{i}-site"], files[f"p{i}-desc"] = project_parts(t, i, title, desc, st, site)
+            else:
+                files[f"p{i}"] = project(t, i, title, desc, st)
         for name, s in files.items():
             with open(os.path.join(out, f"{name}.svg"), "w") as fh:
                 fh.write(s)
-    links = "".join(f'<a href="{u}">{pic(f, f"{l}: {v}", "height=\"46\"")}</a>' for f, l, v, u in LINKS)
-    work = "\n".join(f'<a href="https://github.com/{USER}/{repo}">{pic(f"p{i}", f"{title}: {desc}")}</a>'
-                     for i, (repo, title, desc) in enumerate(PROJECTS, 1))
+    links = "".join((f'<a href="{u}">' if u else "") + pic(f, f"{l}: {v}", 'height="46"') + ("</a>" if u else "") for f, l, v, u in LINKS)
+    def card(i, repo, title, desc, site):
+        gh = f"https://github.com/{USER}/{repo}"
+        if site:
+            return (f'<a href="{gh}">{pic(f"p{i}", title)}</a>\n<a href="https://{site}">{pic(f"p{i}-site", f"Live: {site}")}</a>\n'
+                    f'<a href="{gh}">{pic(f"p{i}-desc", desc)}</a>')
+        return f'<a href="{gh}">{pic(f"p{i}", f"{title}: {desc}")}</a>'
+    work = "\n".join(card(i, *p) for i, p in enumerate(PROJECTS, 1))
     readme = f"""{pic("header", f"Creed. {ROLE} {LINE}")}
 
 <p>

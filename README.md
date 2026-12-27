@@ -14,10 +14,10 @@
 <a href="https://github.com/creedweb3/dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p3.svg?v=2886f67e"><img src="assets/light/p3.svg?v=064780bf" width="100%" alt="dotfiles: Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper."></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-h.svg?v=a8de8cbb"><img src="assets/light/stack-h.svg?v=6a27cc07" width="100%" alt="Stack"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=316b826a"><img src="assets/light/stack.svg?v=fbe541b3" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript, JavaScript, HTML5, CSS3, Python, Supabase, Java, PostgreSQL, GraphQL, Shopify, Cloudflare, Git, Playwright, WebGL, Claude Code, Arch Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=35cb13be"><img src="assets/light/stack.svg?v=56c3821b" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript, JavaScript, HTML5, CSS3, Python, Supabase, Java, PostgreSQL, GraphQL, Shopify, Cloudflare, Git, Playwright, WebGL, Claude, Arch Linux"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=2729c9de"><img src="assets/light/activity.svg?v=d02fecde" width="100%" alt="Activity, last 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=56cabce4"><img src="assets/light/snake.svg?v=cd93554c" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=04cc6cd1"><img src="assets/light/activity-stats.svg?v=53d4f5ce" width="100%" alt="1,513 contributions in the last 12 months, best streak 13 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=1d6caf8a"><img src="assets/light/activity-stats.svg?v=f394926c" width="100%" alt="1,517 contributions in the last 12 months, best streak 13 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=9b02c524"><img src="assets/light/footer.svg?v=92de58bc" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

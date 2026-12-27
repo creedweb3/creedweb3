@@ -31,7 +31,7 @@ PROJECTS = [  # repo, title, description, live site ("" for none)
 STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language"),
          ("JavaScript", "Language"), ("HTML5", "Markup"), ("CSS3", "Styling"), ("Python", "Scripting"), ("Supabase", "Backend"),
          ("Java", "Language"), ("PostgreSQL", "Database"), ("GraphQL", "API"), ("Shopify", "E-commerce"), ("Cloudflare", "Hosting"),
-         ("Git", "Version control"), ("Playwright", "Testing"), ("WebGL", "Graphics"), ("Claude Code", "AI"), ("Arch Linux", "OS")]
+         ("Git", "Version control"), ("Playwright", "Testing"), ("WebGL", "Graphics"), ("Claude", "AI"), ("Arch Linux", "OS")]
 LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
     ("l-site", "Website", "soon", ""),
@@ -131,11 +131,11 @@ def project_parts(t, i, title, desc, stars, site):
 def stack(t):
     out = []
     for i, (s, role) in enumerate(STACK):
-        x, y = 48 + i % 5 * 162, i // 5 * 64  # five to a row
+        x, y = 48 + i % 4 * 208, i // 4 * 64  # four to a row, so long names never crowd the next logo
         # 30px logo in the text colour, name beside it, role underneath
         out += [f'<path transform="translate({x} {12 + y}) scale(1.25)" d="{ICONS[s]}" fill="{t["k"]}"/>',
                 T(x + 42, 30 + y, s, 18, t["k"], 700), T(x + 42, 48 + y, role.upper(), 9.5, t["mu"], 600, ls=1.5)]
-    return svg(W, 68 + (len(STACK) - 1) // 5 * 64, "".join(out))
+    return svg(W, 68 + (len(STACK) - 1) // 4 * 64, "".join(out))
 
 
 def activity_head(t, d):

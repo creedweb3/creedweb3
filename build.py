@@ -23,10 +23,12 @@ SANS = "Inter,'Helvetica Neue',Helvetica,Arial,sans-serif"
 NAME = "Creed."
 ROLE = "Web developer in London."
 LINE = "Computer Science graduate. Fast front-ends, GPU video and Shopify themes."
-PROJECTS = [  # repo, title, description, live site ("" for none)
-    ("anime4nerd", "anime4nerd", "Real-time GPU upscaling for any web video, in WebGL2. 1,000+ users, rated 4.9/5.", "anime4nerd.com"),
-    ("TheCartRoom", "The Cart Room", "Responsive Shopify theme. Live demo at thecartroom.com, tested at 7 screen sizes.", "thecartroom.com"),
-    ("dotfiles", "dotfiles", "Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper.", ""),
+PROJECTS = [  # repo, title, description, links shown under the name: [(label, url), ...]
+    ("anime4nerd", "anime4nerd", "Real-time GPU upscaling for any web video, in WebGL2. 1,000+ users, rated 4.9/5.",
+     [("Website", "https://anime4nerd.com"), ("Chrome", "https://anime4nerd.com/chrome"), ("Firefox", "https://anime4nerd.com/firefox")]),
+    ("TheCartRoom", "The Cart Room", "Responsive Shopify theme. Live demo at thecartroom.com, tested at 7 screen sizes.",
+     [("Demo", "https://thecartroom.com")]),
+    ("dotfiles", "dotfiles", "Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper.", []),
 ]
 STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language"),
          ("JavaScript", "Language"), ("HTML5", "Markup"), ("CSS3", "Styling"), ("Python", "Scripting"), ("Supabase", "Backend"),
@@ -119,13 +121,36 @@ def project(t, i, title, desc, stars):
                + T(84, 54, desc, 12.5, t["mu"]) + f'<line x1="48" y1="71" x2="852" y2="71" stroke="{t["g"]}"/>')
 
 
-def project_parts(t, i, title, desc, stars, site):
-    """The same card cut into three strips, so the address can link to the site and the rest to the repo."""
+# Helvetica Bold advance widths (per 1000 em), close to what GitHub's viewers render the SVG text in
+_CW = dict(zip("abcdefghijklmnopqrstuvwxyz", [556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889,
+                                              611, 611, 611, 611, 389, 556, 333, 611, 556, 778, 556, 556, 500]))
+_CW.update({" ": 278, ".": 278, "-": 333, "↗": 800, "W": 944, "M": 833, "I": 278, "J": 556})
+
+
+def text_w(label):
+    """Width of a link label (with its arrow) at 12.5px."""
+    return round(sum(_CW.get(c, 722 if c.isupper() else 556) for c in f"{label} ↗") * 12.5 / 1000)
+
+
+def link_widths(links):
+    """Widths of the pieces of the link row: each piece is its label, then a dot before the next one.
+    They add up to W, so the pieces sit on one line at any page width."""
+    ws = [(84 if j == 0 else 0) + text_w(label) + 24 for j, (label, _) in enumerate(links)]
+    ws[-1] = W - sum(ws[:-1])  # the last piece takes the rest of the row
+    return ws
+
+
+def project_parts(t, i, title, desc, stars, links):
+    """The same card cut into strips: the name and description link to the repo, each link under the name to its own page."""
     star = T(852, 32, f"★ {stars}", 13, t["red"], 700, "end") if stars else ""
     top = svg(W, 40, T(48, 32, f"0{i}", 12, t["red"], 700) + T(84, 32, title, 22, t["k"], 700, ls=-.5) + star)
-    url = svg(W, 20, T(84, 12, f"{site} ↗", 12.5, t["red"], 600))
+    pieces = []
+    for j, ((label, _), w) in enumerate(zip(links, link_widths(links))):
+        x = 84 if j == 0 else 0
+        dot = T(x + text_w(label) + 8, 12, "•", 12.5, t["mu"], 600) if j < len(links) - 1 else ""
+        pieces.append(svg(w, 20, T(x, 12, f"{label} ↗", 12.5, t["red"], 600) + dot))
     bot = svg(W, 32, T(84, 14, desc, 12.5, t["mu"]) + f'<line x1="48" y1="31" x2="852" y2="31" stroke="{t["g"]}"/>')
-    return top, url, bot
+    return top, pieces, bot
 
 
 def stack(t):
@@ -182,21 +207,25 @@ def main():
                  "activity": activity_head(t, d), "activity-stats": activity_stats(t, d), "footer": footer(t)}
         for i, (f, label, value, _) in enumerate(LINKS):
             files[f] = link(t, label, value, i == 0)
-        for i, (repo, title, desc, site) in enumerate(PROJECTS, 1):
+        for i, (repo, title, desc, links) in enumerate(PROJECTS, 1):
             st = d["stars"].get(repo, 0)
-            if site:
-                files[f"p{i}"], files[f"p{i}-site"], files[f"p{i}-desc"] = project_parts(t, i, title, desc, st, site)
+            if links:
+                files[f"p{i}"], pieces, files[f"p{i}-desc"] = project_parts(t, i, title, desc, st, links)
+                for j, piece in enumerate(pieces, 1):
+                    files[f"p{i}-link{j}"] = piece
             else:
                 files[f"p{i}"] = project(t, i, title, desc, st)
         for name, s in files.items():
             with open(os.path.join(out, f"{name}.svg"), "w") as fh:
                 fh.write(s)
     links = "".join((f'<a href="{u}">' if u else "") + pic(f, f"{l}: {v}", 'height="46"') + ("</a>" if u else "") for f, l, v, u in LINKS)
-    def card(i, repo, title, desc, site):
+    def card(i, repo, title, desc, links):
         gh = f"https://github.com/{USER}/{repo}"
-        if site:
-            return (f'<a href="{gh}">{pic(f"p{i}", title)}</a>\n<a href="https://{site}">{pic(f"p{i}-site", f"Live: {site}")}</a>\n'
-                    f'<a href="{gh}">{pic(f"p{i}-desc", desc)}</a>')
+        if links:
+            # no whitespace between the pieces, or GitHub would put a gap (or a line break) between them
+            row = "".join(f'<a href="{url}">{pic(f"p{i}-link{j}", label, f'width="{w / W * 100:.3f}%"')}</a>'
+                          for j, ((label, url), w) in enumerate(zip(links, link_widths(links)), 1))
+            return f'<a href="{gh}">{pic(f"p{i}", title)}</a>\n{row}\n<a href="{gh}">{pic(f"p{i}-desc", desc)}</a>'
         return f'<a href="{gh}">{pic(f"p{i}", f"{title}: {desc}")}</a>'
     work = "\n".join(card(i, *p) for i, p in enumerate(PROJECTS, 1))
     readme = f"""{pic("header", f"Creed. {ROLE} {LINE}")}

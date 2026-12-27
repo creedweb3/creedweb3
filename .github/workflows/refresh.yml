@@ -32,7 +32,7 @@ jobs:
       - run: python3 build.py --fit-snake
       - name: Commit if anything changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Creed"
+          git config user.email "117869313+creedweb3@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || { git commit -m "chore: refresh activity"; git push; }

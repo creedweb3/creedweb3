@@ -36,7 +36,7 @@ STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), (
          ("Git", "Version control"), ("Playwright", "Testing"), ("WebGL", "Graphics"), ("Claude", "AI"), ("Arch Linux", "OS")]
 LINKS = [  # file, label, value, url
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
-    ("l-site", "Website", "soon", ""),
+    ("l-site", "Website", "heydeep.dev", "https://heydeep.dev/"),
     ("l-linkedin", "LinkedIn", "deep2412", "https://www.linkedin.com/in/deep2412/"),
 ]
 

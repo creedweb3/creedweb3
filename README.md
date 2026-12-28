@@ -1,7 +1,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg?v=ceeffaba"><img src="assets/light/header.svg?v=b88dbdcc" width="100%" alt="Creed. Web developer in London. Computer Science graduate. Fast front-ends, GPU video and Shopify themes."></picture>
 
 <p>
-<a href="https://discord.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-discord.svg?v=9c82fb31"><img src="assets/light/l-discord.svg?v=36ddda46" height="46" alt="Discord: web3.creed"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-site.svg?v=e50e0faf"><img src="assets/light/l-site.svg?v=922cc2a7" height="46" alt="Website: soon"></picture><a href="https://www.linkedin.com/in/deep2412/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-linkedin.svg?v=5bb0d16a"><img src="assets/light/l-linkedin.svg?v=7068b1ed" height="46" alt="LinkedIn: deep2412"></picture></a>
+<a href="https://discord.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-discord.svg?v=9c82fb31"><img src="assets/light/l-discord.svg?v=36ddda46" height="46" alt="Discord: web3.creed"></picture></a><a href="https://heydeep.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-site.svg?v=1731a313"><img src="assets/light/l-site.svg?v=de53040e" height="46" alt="Website: heydeep.dev"></picture></a><a href="https://www.linkedin.com/in/deep2412/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-linkedin.svg?v=5bb0d16a"><img src="assets/light/l-linkedin.svg?v=7068b1ed" height="46" alt="LinkedIn: deep2412"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/work.svg?v=ef1141c0"><img src="assets/light/work.svg?v=a65370f6" width="100%" alt="Selected work"></picture>
@@ -16,8 +16,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-h.svg?v=a8de8cbb"><img src="assets/light/stack-h.svg?v=6a27cc07" width="100%" alt="Stack"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=35cb13be"><img src="assets/light/stack.svg?v=56c3821b" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript, JavaScript, HTML5, CSS3, Python, Supabase, Java, PostgreSQL, GraphQL, Shopify, Cloudflare, Git, Playwright, WebGL, Claude, Arch Linux"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=8d6ff0c5"><img src="assets/light/activity.svg?v=498448ff" width="100%" alt="Activity, last 12 months"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=d4ae25dd"><img src="assets/light/activity.svg?v=add0bc6f" width="100%" alt="Activity, last 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=56cabce4"><img src="assets/light/snake.svg?v=cd93554c" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=96ff927d"><img src="assets/light/activity-stats.svg?v=c88ab9ab" width="100%" alt="2,905 contributions in the last 12 months, best streak 22 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=b3b87629"><img src="assets/light/activity-stats.svg?v=835e461d" width="100%" alt="2,966 contributions in the last 12 months, best streak 22 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=9b02c524"><img src="assets/light/footer.svg?v=92de58bc" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

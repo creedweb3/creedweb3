@@ -34,10 +34,10 @@ STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), (
          ("JavaScript", "Language"), ("HTML5", "Markup"), ("CSS3", "Styling"), ("Python", "Scripting"), ("Supabase", "Backend"),
          ("Java", "Language"), ("PostgreSQL", "Database"), ("GraphQL", "API"), ("Shopify", "E-commerce"), ("Cloudflare", "Hosting"),
          ("Git", "Version control"), ("Playwright", "Testing"), ("WebGL", "Graphics"), ("Claude", "AI"), ("Arch Linux", "OS")]
-LINKS = [  # file, label, value, url (LinkedIn is a placeholder until the profile exists)
+LINKS = [  # file, label, value, url
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
     ("l-site", "Website", "soon", ""),
-    ("l-linkedin", "LinkedIn", "sudo rebuild", "https://www.linkedin.com/"),
+    ("l-linkedin", "LinkedIn", "deep2412", "https://www.linkedin.com/in/deep2412/"),
 ]
 
 # Transparent backgrounds, so each version sits on GitHub's own page colour

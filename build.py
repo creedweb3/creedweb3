@@ -185,7 +185,7 @@ def activity_stats(t, d):
 def footer(t):
     year = datetime.date.today().year
     # its top rule is drawn by activity_stats, so the stats band stays centred
-    return svg(W, 28, T(48, 16, "Activity redrawn daily by a GitHub Action", 11, t["mu"])
+    return svg(W, 28, T(48, 16, "Peekaboo. The snake eats my commits daily.", 11, t["mu"])
                + T(852, 16, f"{USER} · {year}", 11, t["mu"], a="end"))
 
 
@@ -247,7 +247,7 @@ def main():
 {pic("snake", "A snake eating the contribution grid")}
 {pic("activity-stats", f"{d['total']:,} contributions in the last 12 months, best streak {d['best']} days")}
 
-{pic("footer", "Activity redrawn daily by a GitHub Action")}
+{pic("footer", "Peekaboo. The snake eats my commits daily.")}
 """
     with open(os.path.join(HERE, "README.md"), "w") as fh:
         fh.write(readme)

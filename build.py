@@ -177,9 +177,9 @@ def activity_stats(t, d):
     col = (852 - 48) / len(stats)  # equal columns across the full width, each stat centred in its own
     for i, (n, label) in enumerate(stats):
         x = round(48 + col * (i + 0.5), 1)
-        b += [T(x, 40, n, 24, t["k"], 800, "middle", ls=-1), T(x, 56, label, 11, t["mu"], 500, "middle")]
-    b.append(f'<line x1="48" y1="72" x2="852" y2="72" stroke="{t["g"]}"/>')  # bottom rule: stats sit midway between the two lines
-    return svg(W, 80, "".join(b))
+        b += [T(x, 52, n, 24, t["k"], 800, "middle", ls=-1), T(x, 68, label, 11, t["mu"], 500, "middle")]
+    b.append(f'<line x1="48" y1="96" x2="852" y2="96" stroke="{t["g"]}"/>')  # bottom rule: stats sit midway between the two lines
+    return svg(W, 104, "".join(b))
 
 
 def footer(t):

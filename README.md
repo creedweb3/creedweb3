@@ -18,6 +18,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=231a98e2"><img src="assets/light/activity.svg?v=72b7e13b" width="100%" alt="Activity, last 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=657bd798"><img src="assets/light/snake.svg?v=d730c7f0" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=1ec19fb6"><img src="assets/light/activity-stats.svg?v=af809182" width="100%" alt="2,984 contributions in the last 12 months, best streak 22 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=479c4d64"><img src="assets/light/activity-stats.svg?v=2625a51a" width="100%" alt="2,985 contributions in the last 12 months, best streak 22 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=eaa7d45a"><img src="assets/light/footer.svg?v=e2bfefbc" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

@@ -27,7 +27,7 @@ PROJECTS = [  # repo, title, description, links shown under the name: [(label, u
     ("anime4nerd", "anime4nerd", "Real-time GPU upscaling for any web video, in WebGL2. 1,000+ users, rated 5.0/5.",
      [("Website", "https://anime4nerd.com"), ("Chrome", "https://anime4nerd.com/chrome"), ("Firefox", "https://anime4nerd.com/firefox")]),
     ("TheCartRoom", "The Cart Room", "Responsive Shopify theme. Live demo at thecartroom.com, tested at 7 screen sizes.",
-     [("Demo", "https://thecartroom.com")]),
+     [("Live store", "https://thecartroom.com")]),
     ("dotfiles", "dotfiles", "Hyprland + Quickshell rice for Arch. Every colour comes from the wallpaper.", []),
 ]
 STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), ("MongoDB", "Database"), ("TypeScript", "Language"),

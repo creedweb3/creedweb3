@@ -24,7 +24,7 @@ NAME = "Creed."
 ROLE = "Web developer in London."
 LINE = "Computer Science graduate. Fast front-ends, GPU video and Shopify themes."
 PROJECTS = [  # repo, title, description, links shown under the name: [(label, url), ...]
-    ("anime4nerd", "anime4nerd", "Real-time GPU upscaling for any web video, in WebGL2. 1,000+ users, rated 4.9/5.",
+    ("anime4nerd", "anime4nerd", "Real-time GPU upscaling for any web video, in WebGL2. 1,000+ users, rated 5.0/5.",
      [("Website", "https://anime4nerd.com"), ("Chrome", "https://anime4nerd.com/chrome"), ("Firefox", "https://anime4nerd.com/firefox")]),
     ("TheCartRoom", "The Cart Room", "Responsive Shopify theme. Live demo at thecartroom.com, tested at 7 screen sizes.",
      [("Demo", "https://thecartroom.com")]),

@@ -17,7 +17,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=35cb13be"><img src="assets/light/stack.svg?v=56c3821b" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript, JavaScript, HTML5, CSS3, Python, Supabase, Java, PostgreSQL, GraphQL, Shopify, Cloudflare, Git, Playwright, WebGL, Claude, Arch Linux"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=231a98e2"><img src="assets/light/activity.svg?v=72b7e13b" width="100%" alt="Activity, last 12 months"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=56cabce4"><img src="assets/light/snake.svg?v=cd93554c" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=4fda3182"><img src="assets/light/activity-stats.svg?v=a16893ea" width="100%" alt="2,983 contributions in the last 12 months, best streak 22 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=657bd798"><img src="assets/light/snake.svg?v=d730c7f0" width="100%" alt="A snake eating the contribution grid"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=1ec19fb6"><img src="assets/light/activity-stats.svg?v=af809182" width="100%" alt="2,984 contributions in the last 12 months, best streak 22 days"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=9b02c524"><img src="assets/light/footer.svg?v=92de58bc" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=eaa7d45a"><img src="assets/light/footer.svg?v=e2bfefbc" width="100%" alt="Activity redrawn daily by a GitHub Action"></picture>

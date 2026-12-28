@@ -37,7 +37,7 @@ STACK = [("React", "Frontend"), ("Node.js", "Runtime"), ("Express", "Server"), (
 LINKS = [  # file, label, value, url
     ("l-discord", "Discord", "web3.creed", "https://discord.com/"),
     ("l-site", "Website", "heydeep.dev", "https://heydeep.dev/"),
-    ("l-linkedin", "LinkedIn", "deep2412", "https://www.linkedin.com/in/deep2412/"),
+    ("l-linkedin", "LinkedIn", "heydeep-dev", "https://www.linkedin.com/in/heydeep-dev/"),
 ]
 
 # Transparent backgrounds, so each version sits on GitHub's own page colour

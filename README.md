@@ -5,7 +5,7 @@
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/work.svg?v=ef1141c0"><img src="assets/light/work.svg?v=a65370f6" width="100%" alt="Selected work"></picture>
-<a href="https://github.com/creedweb3/anime4nerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1.svg?v=63eb0981"><img src="assets/light/p1.svg?v=f08a2ed1" width="100%" alt="anime4nerd"></picture></a>
+<a href="https://github.com/creedweb3/anime4nerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1.svg?v=3657b989"><img src="assets/light/p1.svg?v=c0489d40" width="100%" alt="anime4nerd"></picture></a>
 <a href="https://anime4nerd.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1-link1.svg?v=507c5139"><img src="assets/light/p1-link1.svg?v=d89ca2e1" width="18.778%" alt="Website"></picture></a><a href="https://anime4nerd.com/chrome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1-link2.svg?v=30537d69"><img src="assets/light/p1-link2.svg?v=da6cf51d" width="9.444%" alt="Chrome"></picture></a><a href="https://anime4nerd.com/firefox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1-link3.svg?v=1f635feb"><img src="assets/light/p1-link3.svg?v=b70749e9" width="71.778%" alt="Firefox"></picture></a>
 <a href="https://github.com/creedweb3/anime4nerd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p1-desc.svg?v=5ac3e99c"><img src="assets/light/p1-desc.svg?v=f5e1cbb1" width="100%" alt="Real-time GPU upscaling for any web video, in WebGL2. 1,000+ users, rated 5.0/5."></picture></a>
 <a href="https://github.com/creedweb3/TheCartRoom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p2.svg?v=e8ec3845"><img src="assets/light/p2.svg?v=7e95441e" width="100%" alt="The Cart Room"></picture></a>
@@ -17,7 +17,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=35cb13be"><img src="assets/light/stack.svg?v=56c3821b" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript, JavaScript, HTML5, CSS3, Python, Supabase, Java, PostgreSQL, GraphQL, Shopify, Cloudflare, Git, Playwright, WebGL, Claude, Arch Linux"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=41b323aa"><img src="assets/light/activity.svg?v=38554047" width="100%" alt="Activity, last 12 months"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=822e24fa"><img src="assets/light/snake.svg?v=05f6e233" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=56a90608"><img src="assets/light/activity-stats.svg?v=29389732" width="100%" alt="3,053 contributions in the last 12 months, best streak 22 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=f2f6c29f"><img src="assets/light/snake.svg?v=179426d4" width="100%" alt="A snake eating the contribution grid"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=d73bebb2"><img src="assets/light/activity-stats.svg?v=b244fc32" width="100%" alt="3,055 contributions in the last 12 months, best streak 22 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=a96f521c"><img src="assets/light/footer.svg?v=4968c4ca" width="100%" alt="Peekaboo. The snake eats my commits daily."></picture>

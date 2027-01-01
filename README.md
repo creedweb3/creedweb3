@@ -17,7 +17,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=35cb13be"><img src="assets/light/stack.svg?v=56c3821b" width="100%" alt="Stack: React, Node.js, Express, MongoDB, TypeScript, JavaScript, HTML5, CSS3, Python, Supabase, Java, PostgreSQL, GraphQL, Shopify, Cloudflare, Git, Playwright, WebGL, Claude, Arch Linux"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg?v=41b323aa"><img src="assets/light/activity.svg?v=38554047" width="100%" alt="Activity, last 12 months"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=f2f6c29f"><img src="assets/light/snake.svg?v=179426d4" width="100%" alt="A snake eating the contribution grid"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=d73bebb2"><img src="assets/light/activity-stats.svg?v=b244fc32" width="100%" alt="3,055 contributions in the last 12 months, best streak 22 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/snake.svg?v=91f41bad"><img src="assets/light/snake.svg?v=fc0a2efc" width="100%" alt="A snake eating the contribution grid"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity-stats.svg?v=f3d8282c"><img src="assets/light/activity-stats.svg?v=ef8ab137" width="100%" alt="3,060 contributions in the last 12 months, best streak 22 days"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=a96f521c"><img src="assets/light/footer.svg?v=4968c4ca" width="100%" alt="Peekaboo. The snake eats my commits daily."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=dd458ba3"><img src="assets/light/footer.svg?v=32a2ee77" width="100%" alt="Peekaboo. The snake eats my commits daily."></picture>
